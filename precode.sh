@@ -1,4 +1,5 @@
 #!/bin/bash
+# ветка second-iteration
 
 # создаём каталог task с вложенными директориями
 # task
